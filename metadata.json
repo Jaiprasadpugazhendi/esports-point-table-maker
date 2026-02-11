@@ -1,0 +1,5 @@
+{
+  "name": "Esports Point Table Maker",
+  "description": "A production-ready esports tournament management system with dynamic ranking, scoring rules, and role-based access for games like BGMI and Free Fire.",
+  "requestFramePermissions": []
+}

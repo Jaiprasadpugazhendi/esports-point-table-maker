@@ -1,0 +1,164 @@
+{
+  "users": [
+    {
+      "id": "u-google-1770214108996",
+      "email": "google.user@gmail.com",
+      "role": "super_admin",
+      "profile": {
+        "uid": "LH-Q48Z-P",
+        "rating": 1200
+      },
+      "createdAt": 1770214108996
+    },
+    {
+      "id": "u-1770214531824",
+      "email": "test1@gmail.com",
+      "password": "test123",
+      "role": "player",
+      "profile": {
+        "uid": "LH-GFP8-A",
+        "rating": 1200
+      },
+      "createdAt": 1770214531824
+    },
+    {
+      "id": "u-1770215144153",
+      "email": "tamil@gmail.com",
+      "password": "tamil123",
+      "role": "player",
+      "profile": {
+        "uid": "LH-2RFQ-Y",
+        "rating": 1200
+      },
+      "createdAt": 1770215144153
+    },
+    {
+      "id": "u-admin-seed",
+      "email": "admin@scrimhub.com",
+      "password": "password123",
+      "role": "Super Admin",
+      "profile": {
+        "uid": "LH-ADMIN-001",
+        "rating": 9999
+      },
+      "createdAt": 1770215358448
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "t-1",
+      "name": "BGMI Scrims Pro S1",
+      "game": "BGMI",
+      "status": "Ongoing",
+      "teams": [
+        {
+          "id": "tm-1",
+          "name": "Team Soul"
+        },
+        {
+          "id": "tm-2",
+          "name": "GodLike Esports"
+        },
+        {
+          "id": "tm-3",
+          "name": "Entity Gaming"
+        }
+      ],
+      "matches": [
+        {
+          "id": "m-1",
+          "matchNumber": 1,
+          "scores": [
+            {
+              "teamId": "tm-1",
+              "rank": 1,
+              "kills": 12
+            },
+            {
+              "teamId": "tm-2",
+              "rank": 2,
+              "kills": 5
+            },
+            {
+              "teamId": "tm-3",
+              "rank": 3,
+              "kills": 2
+            }
+          ]
+        }
+      ],
+      "scoringRules": {
+        "pointsPerKill": 1,
+        "tieBreakerByKills": true,
+        "placementPoints": {
+          "1": 15,
+          "2": 12,
+          "3": 10,
+          "4": 8,
+          "5": 6,
+          "6": 4,
+          "7": 2,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0
+        }
+      },
+      "totalMatchesExpected": 6,
+      "createdAt": 1770214099829,
+      "accessType": "Closed",
+      "creatorId": "system",
+      "region": "Global",
+      "prizePool": "$1,000",
+      "year": 2024
+    }
+  ],
+  "teams": [],
+  "logs": [
+    {
+      "action": "Login",
+      "details": "User established connection",
+      "role": "player",
+      "userEmail": "tamil@gmail.com",
+      "id": "log-1770215157977",
+      "timestamp": 1770215157977
+    },
+    {
+      "action": "Registration",
+      "details": "New player account created: tamil@gmail.com",
+      "role": "player",
+      "userEmail": "tamil@gmail.com",
+      "id": "log-1770215144161",
+      "timestamp": 1770215144161
+    },
+    {
+      "action": "Registration",
+      "details": "New player account created: test1@gmail.com",
+      "role": "player",
+      "userEmail": "test1@gmail.com",
+      "id": "log-1770214531835",
+      "timestamp": 1770214531835
+    },
+    {
+      "action": "Logout",
+      "details": "User terminated connection",
+      "role": "super_admin",
+      "userEmail": "google.user@gmail.com",
+      "id": "log-1770214162494",
+      "timestamp": 1770214162494
+    },
+    {
+      "action": "Login",
+      "details": "User established connection",
+      "role": "super_admin",
+      "userEmail": "google.user@gmail.com",
+      "id": "log-1770214109007",
+      "timestamp": 1770214109007
+    }
+  ]
+}
